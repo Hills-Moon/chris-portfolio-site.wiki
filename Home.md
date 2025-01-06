@@ -28,8 +28,11 @@ This project is a demonstration of how an **AI-powered Product Manager** can lev
 ---
 
 ## Future Enhancements
-- Incorporate more analytics (e.g., visitor tracking) to optimize site performance.
+
 - Potentially integrate a **chatbot** for potential employers to ask questions about projects, skills, and experiences.
+
+## Completed Enhancements
+- Incorporated Google Analytics (e.g., visitor tracking).
 
 ---
 
